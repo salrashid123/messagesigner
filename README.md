@@ -1,7 +1,7 @@
 
 ## crypto.MessageSigner wrapper
 
-`go 1.25.1` introduced the [crypto.MessageSigner](introduced in https://tip.golang.org/doc/go1.25#cryptopkgcrypto) which allows an implementation to perform the digest operation on the raw data to sign. see [issues/63405](https://github.com/golang/go/issues/63405)
+`go 1.25.1` introduced the [crypto.MessageSigner](https://pkg.go.dev/crypto#MessageSigner)  which allows an implementation to perform the digest operation on the raw data to sign. see [issues/63405](https://github.com/golang/go/issues/63405)
 
 Previously when you used [crypto.Signer](https://pkg.go.dev/crypto#Signer), an implementation expected the data to **already** be hashed.
 
